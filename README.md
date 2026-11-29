@@ -2,7 +2,7 @@
 <h3>AIM:</h3>
 <h3>ENTER YOUR NAME : MUTHUAKASH M</h3>
 <h3>ENTER YOUR REGISTER NO : 212225230194</h3>
-<h3>EX. NO : 02</h3>
+<h3>EX. NO : 03</h3>
 <h3>DATE : 29/11/2026</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
